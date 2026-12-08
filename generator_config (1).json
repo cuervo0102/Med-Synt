@@ -1,0 +1,83 @@
+{
+ "config": {
+  "arch": {
+   "base": 64,
+   "mults": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "num_res": 2,
+   "attn_levels": [
+    2,
+    3
+   ],
+   "dropout": 0.1
+  },
+  "T": 1000,
+  "img": 64,
+  "num_classes": 7,
+  "null": 7,
+  "class_names": [
+   "actinic keratoses and intraepithelial carcinoma",
+   "basal cell carcinoma",
+   "benign keratosis-like lesions",
+   "dermatofibroma",
+   "melanoma",
+   "melanocytic nevi",
+   "vascular lesions"
+  ],
+  "seed": 0,
+  "schedule": "linear 1e-4 -> 0.02",
+  "target": "epsilon",
+  "train": {
+   "arch": {
+    "base": 64,
+    "mults": [
+     1,
+     2,
+     2,
+     2
+    ],
+    "num_res": 2,
+    "attn_levels": [
+     2,
+     3
+    ],
+    "dropout": 0.1
+   },
+   "T": 1000,
+   "steps": 30000,
+   "batch": 64,
+   "lr": 0.0002,
+   "ema": 0.9995,
+   "p_uncond": 0.1,
+   "sampling": "none",
+   "ckpt_every": 2000,
+   "preview_every": 2000,
+   "max_minutes": 540
+  }
+ },
+ "steps_done": 30000,
+ "steps_planned": 30000,
+ "quick_run": false,
+ "guidance_studied": [
+  0.0,
+  2.0,
+  4.0
+ ],
+ "rare_classes": [
+  3,
+  6
+ ],
+ "train_images_per_class": {
+  "0": 228,
+  "1": 359,
+  "2": 769,
+  "3": 80,
+  "4": 779,
+  "5": 4693,
+  "6": 99
+ }
+}
